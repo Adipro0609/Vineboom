@@ -1,1 +1,19 @@
-# Vineboom
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vine Boom Button</title>
+</head>
+<body>
+  <button id="vineboom-btn">Play Vine Boom</button>
+  <!-- Replace the src with the MP3/WAV URL of the vine boom sound -->
+  <audio id="vineboom-audio" src="https://cdn.pixabay.com/audio/2022/10/24/audio_12f5fa3b95.mp3"></audio>
+  <script>
+    document.getElementById('vineboom-btn').addEventListener('click', function() {
+      const audio = document.getElementById('vineboom-audio');
+      audio.currentTime = 0; // Rewind on each click
+      audio.play();
+    });
+  </script>
+</body>
+</html>
